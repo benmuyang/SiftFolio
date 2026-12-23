@@ -1,0 +1,47 @@
+SiftFolio (档觅) — Third-Party Open-Source Software Notices
+Version: 0.3.1 (2026-12-23)
+
+This product includes open-source software components licensed under permissive
+and weak-copyleft licenses. None of the bundled components are licensed under
+GPL, AGPL, LGPL, or SSPL.
+
+================================================================================
+1. Mozilla Public License 2.0 (MPL-2.0) — Transitive Unmodified Rust Crates
+================================================================================
+The following unmodified crates are statically linked without source changes.
+Source code for each crate is publicly available on crates.io under MPL-2.0:
+  - cssparser (0.38.0)          https://crates.io/crates/cssparser
+  - cssparser-macros (0.7.1)    https://crates.io/crates/cssparser-macros
+  - dtoa-short (0.3.5)          https://crates.io/crates/dtoa-short
+  - selectors (0.41.0)          https://crates.io/crates/selectors
+  - option-ext (0.2.0)          https://crates.io/crates/option-ext
+License text: https://www.mozilla.org/en-US/MPL/2.0/
+
+================================================================================
+2. SIL Open Font License 1.1 (OFL-1.1) — Bundled Offline Fonts
+================================================================================
+  - Geist & Geist Mono (@fontsource/geist, @fontsource/geist-mono)
+    Copyright (c) Vercel Inc.
+License text: https://openfontlicense.org/
+
+================================================================================
+3. Community Data License Agreement — Permissive 2.0 (CDLA-Permissive-2.0)
+================================================================================
+  - webpki-roots (0.26.11 / 1.0.12) — Mozilla CA root certificates bundle
+License text: https://cdla.dev/permissive-2-0/
+
+================================================================================
+4. Permissive Open-Source Components (MIT / Apache-2.0 / BSD / ISC / Zlib / CC0)
+================================================================================
+  - Tauri 2 & official plugins (dialog, opener, global-shortcut, clipboard-manager) — MIT / Apache-2.0
+  - windows-rs — MIT / Apache-2.0
+  - rusqlite (bundled SQLite Public Domain) — MIT
+  - lopdf — MIT
+  - rust_xlsxwriter — MIT / Apache-2.0
+  - ab_glyph — Apache-2.0
+  - image — MIT / Apache-2.0
+  - notify — CC0-1.0
+  - zip, quick-xml, regex, sha2, hex, base64, flate2, chrono, uuid, serde, serde_json — MIT / Apache-2.0
+  - ureq, rustls — MIT / Apache-2.0
+  - React, React DOM, Vite, Tailwind CSS, @phosphor-icons/react — MIT
+  - TypeScript — Apache-2.0

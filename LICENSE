@@ -1,0 +1,100 @@
+SiftFolio (档觅) — 专有免费软件许可协议（仅限个人非商业使用）
+SiftFolio Proprietary Freeware License (Personal Non-Commercial Use Only)
+
+Copyright (c) 2026 SiftFolio Studio. All rights reserved.
+
+================================================================================
+中文条款（具有同等法律效力；如有歧义，以本协议核心授权边界为准）
+================================================================================
+
+本许可协议适用于「档觅 / SiftFolio」桌面端软件（含可执行程序、文档、图标、
+界面资源及相关发布包，下称“本软件”）。下载、安装或运行本软件即表示您同意受
+本协议约束。
+
+1. 个人非商业免费授权（允许的行为）
+   在遵守本协议的前提下，著作权人授予您一项非独占、不可转让、不可再许可、
+   可撤销的有限许可，允许您在自己个人拥有的 Windows 计算机上免费下载、运行
+   本软件用于【个人学习、家庭及个人日常非商业用途】。
+
+2. 明确禁止的行为（严禁商用与二次分发）
+   未经著作权人事先书面授权，您不得进行以下任何行为：
+   (a) 商业使用：将本软件用于任何直接或间接营利目的，或在公司、企业、政府、
+       学校、工作室等组织机构内部进行批量部署、统一采购或商业办公使用；
+   (b) 转售与收费：出售、出租、出借、打包售卖本软件，或通过网盘付费群、引流
+       收费包、镜像站弹窗变现等方式利用本软件牟利；
+   (c) 二次分发与镜像：在未经许可的第三方网站、应用商店、软件合集、网盘或
+       其他渠道重新上传、镜像分发或内嵌本软件安装包（分享推荐请直接指向官方
+       GitHub Releases 发布页）；
+   (d) 逆向与篡改：对本软件进行反编译、反汇编、逆向工程、脱壳、破解授权限制、
+       修改二进制文件、去除或篡改版权声明与品牌标识，或基于本软件制作衍生版
+       本（换壳打包）。
+
+3. 知识产权与权利保留
+   本软件为闭源专有软件，并非开源软件（非 MIT / Apache / GPL 许可）。除本协
+   议第 1 条明确授予的有限使用权外，本软件的所有版权、商标权及其他知识产权均
+   归 SiftFolio Studio 所有。著作权人保留随时修改许可条款、推出付费 Pro 功
+   能及提供商业/企业授权的权利。
+
+4. 第三方开源组件
+   本软件所包含的第三方开源组件仍受其各自原始开源协议管辖，详见随附的
+   `THIRD_PARTY_NOTICES.txt`。本软件不包含任何 GPL / AGPL 传染性组件。
+
+5. 免责声明与责任限制
+   本软件按“现状（AS IS）”免费提供，不附带任何明示或默示的担保（包括但不限
+   于适销性、特定用途适用性及无错误担保）。本软件的报销整理、敏感信息打码、
+   重复文件清理与聊天文件隔离功能均为本地效率辅助工具，请务必在操作前核对原
+   始文件并做好重要数据备份。在适用法律允许的最大范围内，著作权人不对任何数
+   据丢失、业务中断或间接损失承担责任。
+
+6. 商业授权与联系
+   如需企业/团队商业授权、定制合作或官方分销许可，请通过官方 GitHub 仓库或
+   授权联系邮箱与作者取得书面授权。
+
+================================================================================
+English Terms (Personal Non-Commercial Freeware License)
+================================================================================
+
+This License Agreement governs your use of SiftFolio ("the Software"), including
+its compiled executables, documentation, visual assets, and release packages. By
+downloading, installing, or running the Software, you agree to these terms.
+
+1. Grant of License (Personal Non-Commercial Use Only)
+   Subject to the terms of this Agreement, SiftFolio Studio grants you a limited,
+   non-exclusive, non-transferable, non-sublicensable, revocable license to
+   download and use the Software free of charge solely for personal, non-commercial
+   purposes on Windows devices owned and controlled by you.
+
+2. Restrictions (No Commercial Use, No Redistribution, No Reverse Engineering)
+   Without prior written permission from SiftFolio Studio, you may NOT:
+   (a) Commercial Use: Use the Software for any commercial purpose, revenue-
+       generating activity, or internal deployment across companies, enterprises,
+       agencies, schools, or commercial organizations;
+   (b) Resale or Monetization: Sell, rent, lease, sublicense, bundle, or otherwise
+       monetize access to the Software;
+   (c) Redistribution: Re-upload, mirror, repackage, or redistribute the Software
+       binaries on third-party sites, app stores, or file-sharing portals. Please
+       share links pointing exclusively to the official GitHub Releases page;
+   (d) Reverse Engineering & Modification: Decompile, disassemble, reverse
+       engineer, modify, rebrand, or create derivative works from the Software, or
+       remove any copyright, legal, or attribution notices.
+
+3. Ownership & Reservation of Rights
+   The Software is proprietary closed-source freeware, NOT open-source software.
+   All title, copyright, and intellectual property rights remain with SiftFolio
+   Studio. The author reserves the right to introduce paid Pro editions or
+   commercial licenses at any time.
+
+4. Third-Party Open-Source Components
+   Open-source libraries bundled in the Software remain governed by their
+   respective licenses as listed in `THIRD_PARTY_NOTICES.txt`. No GPL or AGPL
+   components are included.
+
+5. Disclaimer of Warranty & Limitation of Liability
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DATA LOSS, OR
+   DIRECT OR INDIRECT DAMAGES ARISING FROM USE OF THE SOFTWARE. Always verify
+   receipts, redacted exports, and backups before sharing or discarding files.
+
+6. Commercial Licensing Inquiries
+   For commercial, enterprise, or authorized distribution inquiries, please
+   contact the author via the official GitHub repository.

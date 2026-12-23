@@ -1,0 +1,45 @@
+name: Bug 反馈 / Bug Report
+description: 反馈软件异常、识别偏差或性能问题
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈！**隐私提醒**：请勿在 Issue 中上传包含真实发票税号、身份证号、手机号、银行卡号或个人敏感信息的原始截图或文件。
+  - type: input
+    id: version
+    attributes:
+      label: SiftFolio 版本
+      placeholder: 例如 v0.3.1
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: Windows 系统版本
+      placeholder: 例如 Windows 11 24H2 / Windows 10 22H2
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: 问题所在模块
+      options:
+        - 智能整理台（扫描 / 命名 / 报销单 / Excel）
+        - 图内秒搜 / 截屏取字
+        - 本地工具箱（PDF / 敏感打码）
+        - 重复清道夫（通用查重 / 一键清理）
+        - 聊天大文件隔离
+        - 后台自动哨兵 / 系统托盘
+        - 撤销时光机
+        - 隐私与引擎 / 其他
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: 问题描述与复现步骤
+      placeholder: 请描述你进行了哪些操作、看到了什么现象、以及原本期望的结果。
+    validations:
+      required: true

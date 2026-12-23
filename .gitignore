@@ -1,0 +1,19 @@
+# Releases-Only Public Repo Guardrail
+# Never commit closed-source code, compiled binaries, archives, or local data here!
+src/
+src-tauri/
+node_modules/
+target/
+dist/
+*.exe
+*.msi
+*.msix
+*.zip
+*.7z
+*.pdb
+*.sqlite3
+*.db
+*.env
+.env.*
+.DS_Store
+Thumbs.db

@@ -1,0 +1,19 @@
+name: 功能建议 / Feature Request
+description: 提出新场景、识别优化或交互改进建议
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: 你想解决什么日常痛点？
+      placeholder: 例如：月底报销时遇到某类车票/发票识别不到金额，或希望支持某个文件夹/客户端场景…
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: 你期望的交互或效果
+      placeholder: 简单说说你觉得怎么用最顺手。
+    validations:
+      required: false

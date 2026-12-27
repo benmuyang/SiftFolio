@@ -4,7 +4,21 @@
 
 [中文说明](./README.md) · [Changelog](./CHANGELOG.md) · [Privacy & EULA](./PRIVACY_AND_EULA.md) · [License (Personal Freeware / Non-Commercial)](./LICENSE)
 
-> **~9.5 MB single portable executable** · **Native Rust + Tauri 2** · **Built-in Windows WinRT Offline OCR** · **Zero telemetry, zero cloud uploads by default, zero admin elevation**
+> **9.56 MB single portable executable (4.72 MB zip)** · **Native Rust + Tauri 2** · **Built-in Windows WinRT Offline OCR** · **Zero telemetry, zero cloud uploads by default, zero admin elevation**
+
+---
+
+## Screenshots (Synthetic Demo Data)
+
+| Smart Organizer (Invoice Rename & Duplicate Flag) | A4 Reimbursement Sheet Builder (2-up / 4-up) |
+|---|---|
+| ![Smart Organizer demo](./docs/screenshots/01_organizer.png) | ![Reimbursement builder demo](./docs/screenshots/02_reimburse.png) |
+
+| Instant Visual Search (Full-Text & OCR Preview) | Duplicate Sweeper (SHA-256 & Recycle Bin) |
+|---|---|
+| ![Instant search demo](./docs/screenshots/03_search.png) | ![Duplicate sweeper demo](./docs/screenshots/04_dedup.png) |
+
+> Note: All screenshots use synthetic demo data created by the developer (captured from internal build `v0.3.0`; `v0.3.1` ships with all security/compliance hardening and multi-client chat folder detection, and placeholder `Pro` labels visible in the UI impose no paywall or feature locks for personal non-commercial use).
 
 ---
 
@@ -30,6 +44,11 @@
    ```
 
 > **Windows SmartScreen Note**: Because this early preview binary is unsigned, Windows SmartScreen may show a blue prompt on first launch. Click **More info → Run anyway** after verifying the SHA-256 checksum.
+
+### Known Limitations
+- **Windows 10/11 64-bit only** (relies on built-in WinRT OCR and WebView2).
+- **Manual review recommended**: Blurry scans or low-resolution photos can cause OCR inaccuracies; always verify amounts before submitting expenses.
+- **Formatting helper only**: Reimbursement PDFs do not perform official tax verification. `.ofd` invoices are parsed into the organizer table and Excel export, and automatically skipped (and excluded from cover totals) when generating A4 PDF reimbursement packs.
 
 ---
 

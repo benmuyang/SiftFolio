@@ -4,7 +4,21 @@
 
 [English README](./README_EN.md) · [更新日志](./CHANGELOG.md) · [隐私与免责说明](./PRIVACY_AND_EULA.md) · [使用许可（个人免费 / 禁止商用）](./LICENSE)
 
-> **单文件绿色版仅 ~9.5 MB** · **原生 Rust + Tauri 2 构建** · **调用 Windows 自带离线 OCR** · **默认零上传、零云端账号、零管理员提权**
+> **单文件绿色版仅 9.56 MB（压缩包 4.72 MB）** · **原生 Rust + Tauri 2 构建** · **调用 Windows 自带离线 OCR** · **默认零上传、零云端账号、零管理员提权**
+
+---
+
+## 界面预览（示例数据）
+
+| 智能整理台（发票改名与重复项标黄） | 报销粘贴单生成（A4 二合一 / 四合一） |
+|---|---|
+| ![智能整理台示例数据](./docs/screenshots/01_organizer.png) | ![报销粘贴单弹窗示例数据](./docs/screenshots/02_reimburse.png) |
+
+| 图内秒搜（跨格式全文检索与右侧 OCR 预览） | 重复清道夫（SHA-256 查重与一键回收站） |
+|---|---|
+| ![图内秒搜双栏视图示例数据](./docs/screenshots/03_search.png) | ![重复清道夫示例数据](./docs/screenshots/04_dedup.png) |
+
+> 注：以上截图均为开发者构造的**示例数据**，不含真实个人单据（截自 `v0.3.0` 内部版，当前 `v0.3.1` 已补齐全部安全整改与多客户端路径探测，界面中少数入口旁早期预留的 `Pro` 灰标在当前个人免费版内**无任何功能限制、无需激活**）。
 
 ---
 
@@ -34,11 +48,16 @@
 
 ### 关于首次运行时的 Windows SmartScreen 提示
 由于当前早期口碑版为个人独立发布的未签名独立 `.exe`，首次双击时 Windows Defender SmartScreen 可能会弹出蓝色提示窗口（“Windows 已保护你的电脑”）：
-- 点击 **「更多信息」→「仍要运行」** 即可正常启动；
-- 如需核验文件未被篡改，可在 PowerShell 中核对 Release 页面附带的 `SHA256SUMS.txt`：
+- 建议先在 PowerShell 中核对 Release 页面附带的 `SHA256SUMS.txt`：
   ```powershell
   Get-FileHash .\SiftFolio_v0.3.1_win_x64_portable.zip -Algorithm SHA256
   ```
+- 确认校验值一致后，点击 **「更多信息」→「仍要运行」** 即可正常启动（也可先在 Windows Sandbox 或断网环境下自行验证）。
+
+### 已知边界（先说清楚）
+- **仅支持 Windows 10/11 64 位**：依赖系统自带 WinRT OCR 与 WebView2，暂无 macOS / Linux / 手机版本。
+- **离线 OCR 需人工复核**：电子 PDF 文本层与清晰截图提取较稳，但模糊拍照件或褶皱扫描件可能认错数字，报销前金额与票号请务必人工核对一遍。
+- **报销粘贴单边界**：仅作本地排版与金额汇总，**不是国家税务机关官方发票真伪查验**；当前版本扫描、改名、查重与 Excel 导出均支持 `.ofd`，但生成 A4 报销粘贴单 PDF 时会自动跳过 `.ofd` 并在弹窗提示（不计入该份封面总额，保证账实一致）。
 
 ---
 

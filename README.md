@@ -53,6 +53,9 @@
   Get-FileHash .\SiftFolio_v0.3.1_win_x64_portable.zip -Algorithm SHA256
   ```
 - 确认校验值一致后，点击 **「更多信息」→「仍要运行」** 即可正常启动（也可先在 Windows Sandbox 或断网环境下自行验证）。
+- **VirusTotal 公开查毒报告（v0.3.1，2026-12-28 实测）**：
+  - `SiftFolio_v0.3.1_win_x64_portable.zip`（**0 / 67**）：https://www.virustotal.com/gui/file/29fd4f28a94a82cad2fb2fb914f8759bac0473262d7392e2d2c4b1b91aa57254
+  - `siftfolio.exe`（**1 / 69**，仅冷门启发式引擎 `Trapmine` 报 `Malicious.moderate.ml.score`，Microsoft Defender / 火绒 / 卡巴斯基 / BitDefender / ESET / CrowdStrike / 金山等全部通过）：https://www.virustotal.com/gui/file/8325e166c4349d326d036724a5a239827b55ccde992c64f017f857a1493d0f78
 
 ### 已知边界（先说清楚）
 - **仅支持 Windows 10/11 64 位**：依赖系统自带 WinRT OCR 与 WebView2，暂无 macOS / Linux / 手机版本。

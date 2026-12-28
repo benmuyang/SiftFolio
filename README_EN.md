@@ -44,6 +44,9 @@
    ```
 
 > **Windows SmartScreen Note**: Because this early preview binary is unsigned, Windows SmartScreen may show a blue prompt on first launch. Click **More info → Run anyway** after verifying the SHA-256 checksum.
+> - **VirusTotal Reports (`v0.3.1`, scanned 2026-12-28)**:
+>   - `SiftFolio_v0.3.1_win_x64_portable.zip` (**0 / 67**): https://www.virustotal.com/gui/file/29fd4f28a94a82cad2fb2fb914f8759bac0473262d7392e2d2c4b1b91aa57254
+>   - `siftfolio.exe` (**1 / 69** — only `Trapmine` heuristic ML false positive; Microsoft Defender, Kaspersky, BitDefender, ESET, CrowdStrike, Huorong, etc. all clean): https://www.virustotal.com/gui/file/8325e166c4349d326d036724a5a239827b55ccde992c64f017f857a1493d0f78
 
 ### Known Limitations
 - **Windows 10/11 64-bit only** (relies on built-in WinRT OCR and WebView2).
